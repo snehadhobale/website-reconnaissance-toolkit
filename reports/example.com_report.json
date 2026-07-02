@@ -1,0 +1,195 @@
+{
+  "domain_info": {
+    "domain": "example.com",
+    "error": "WHOIS lookup failed: timed out"
+  },
+  "dns_records": {
+    "A": [
+      "104.20.23.154",
+      "172.66.147.243"
+    ],
+    "AAAA": [
+      "2606:4700:10::6814:179a",
+      "2606:4700:10::ac42:93f3"
+    ],
+    "MX": [
+      "0 ."
+    ],
+    "NS": [
+      "hera.ns.cloudflare.com.",
+      "elliott.ns.cloudflare.com."
+    ],
+    "TXT": [
+      "\"v=spf1 -all\"",
+      "\"_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9\""
+    ],
+    "CNAME": [],
+    "SOA": [
+      "elliott.ns.cloudflare.com. dns.cloudflare.com. 2407636105 10000 2400 604800 1800"
+    ]
+  },
+  "subdomains": [
+    "www.example.com"
+  ],
+  "port_scan": {
+    "target": "example.com",
+    "hosts": [
+      {
+        "ip": "172.66.147.243",
+        "hostname": "example.com",
+        "state": "up",
+        "ports": [
+          {
+            "port": 21,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "ftp",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 22,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "ssh",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 23,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "telnet",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 25,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "smtp",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 53,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "domain",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 80,
+            "protocol": "tcp",
+            "state": "open",
+            "service": "http",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 110,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "pop3",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 143,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "imap",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 443,
+            "protocol": "tcp",
+            "state": "open",
+            "service": "https",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 445,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "microsoft-ds",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 993,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "imaps",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 995,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "pop3s",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 3306,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "mysql",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 3389,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "ms-wbt-server",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 5432,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "postgresql",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 8080,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "http-proxy",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 8443,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "https-alt",
+            "product": "",
+            "version": ""
+          }
+        ]
+      }
+    ]
+  },
+  "tech_detection": {
+    "url": "https://example.com",
+    "technologies": [
+      "No signatures matched"
+    ],
+    "headers": {
+      "x-deny-reason": "host_not_allowed",
+      "content-length": "98",
+      "content-type": "text/plain",
+      "date": "Wed, 01 Jul 2026 17:14:06 GMT"
+    },
+    "status_code": 403
+  }
+}

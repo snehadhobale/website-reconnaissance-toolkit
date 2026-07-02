@@ -1,0 +1,183 @@
+{
+  "domain_info": {
+    "domain": "scanme.nmap.org",
+    "registrar": "DYNADOT LLC",
+    "creation_date": "1999-01-18 05:00:00",
+    "expiration_date": "2029-01-18 05:00:00",
+    "updated_date": "2026-04-10 17:35:09",
+    "name_servers": "ns1.linode.com, ns2.linode.com, ns3.linode.com, ns4.linode.com, ns5.linode.com",
+    "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "emails": "abuse@dynadot.com",
+    "org": "Super Privacy Service LTD c/o Dynadot",
+    "country": "US"
+  },
+  "dns_records": {
+    "A": [
+      "45.33.32.156"
+    ],
+    "AAAA": [
+      "2600:3c01::f03c:91ff:fe18:bb2f"
+    ],
+    "MX": [],
+    "NS": [],
+    "TXT": [],
+    "CNAME": [],
+    "SOA": []
+  },
+  "subdomains": [],
+  "port_scan": {
+    "target": "scanme.nmap.org",
+    "hosts": [
+      {
+        "ip": "45.33.32.156",
+        "hostname": "scanme.nmap.org",
+        "state": "up",
+        "ports": [
+          {
+            "port": 21,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "ftp",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 22,
+            "protocol": "tcp",
+            "state": "open",
+            "service": "ssh",
+            "product": "OpenSSH",
+            "version": "6.6.1p1 Ubuntu 2ubuntu2.13"
+          },
+          {
+            "port": 23,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "telnet",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 25,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "smtp",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 53,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "domain",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 80,
+            "protocol": "tcp",
+            "state": "open",
+            "service": "http",
+            "product": "Apache httpd",
+            "version": "2.4.7"
+          },
+          {
+            "port": 110,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "pop3",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 143,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "imap",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 443,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "https",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 445,
+            "protocol": "tcp",
+            "state": "filtered",
+            "service": "microsoft-ds",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 993,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "imaps",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 995,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "pop3s",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 3306,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "mysql",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 3389,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "ms-wbt-server",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 5432,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "postgresql",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 8080,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "http-proxy",
+            "product": "",
+            "version": ""
+          },
+          {
+            "port": 8443,
+            "protocol": "tcp",
+            "state": "closed",
+            "service": "https-alt",
+            "product": "",
+            "version": ""
+          }
+        ]
+      }
+    ]
+  },
+  "tech_detection": {
+    "url": "https://scanme.nmap.org",
+    "technologies": [],
+    "headers": {},
+    "status_code": null,
+    "error": "Request failed: HTTPSConnectionPool(host='scanme.nmap.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scanme.nmap.org', port=443) at 0x1cfcfd46710>, 'Connection to scanme.nmap.org timed out. (connect timeout=10)'))"
+  }
+}
